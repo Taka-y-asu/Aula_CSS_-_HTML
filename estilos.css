@@ -1,0 +1,266 @@
+body {
+    font-family: Helvetica, Trebuchet, Arial;
+    background: linear-gradient(-120deg, #fa0606,#000000,#ffffff);
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    justify-content: center; 
+    min-height: 100vh; 
+    margin: 0;
+}
+
+header{
+    text-align: center;
+    color: #ffebeb;
+    margin: 10px; 
+    font-size: 15px
+}
+
+footer {
+    text-align: center;
+    color: #ffebeb;
+    margin: 10px; 
+    font-size: 15px
+}
+
+main{
+    color:white;
+    font-size: large;
+    font-family: cursive;
+}
+
+
+
+
+form {
+    background-color: rgba(188, 150, 150, 0.7);
+    border: 1px solid #bc9696;
+    border-radius: 25px; 
+    padding: 24px; 
+    width: 300px; 
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+form div {
+    margin-bottom: 20px; 
+}
+
+form div:first-child{
+    text-align: center
+}
+
+form label {
+    display: block;
+    margin-bottom: 5px; 
+    font-weight: bold;
+    color: #333;
+}
+
+form input[type="text"],
+form input[type="password"] {
+    width: 100%; 
+    padding: 8px; 
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    
+    box-sizing: border-box; 
+}
+
+.pikachu_img{
+    display:block;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+.frgtpassword {
+    text-align: left;
+    font-size: 14px;
+    margin-top: -5px; 
+    margin-bottom: 15px; 
+
+}
+
+.frgtpassword a {
+    color: #333; 
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.frgtpassword a:hover {
+    color: #f5576c; 
+    text-decoration: underline; 
+}
+
+@keyframes flutuar {
+    0%   { transform: translateY(0px); }   
+    50%  { transform: translateY(-10px); } 
+    100% { transform: translateY(0px); }   
+}
+.pikachu_img {
+    animation: flutuar 2s infinite;
+}
+
+
+
+/*
+Fonte do botão utilizado::after
+https://github.com/workluis59-ship-it/Button-Hover-Effects-part2/blob/main/index.html
+*/
+
+form button.fx-push {
+    background: linear-gradient(#FFDD57 0%,#FFCB05 100%);
+    color: white; 
+    border: none; 
+    padding: 24px; 
+    width: 100%; 
+    box-shadow: 0 6px 0 #cf7f17, 0 8px 15px rgba(0,0,0,0.3);
+    transition: all 0.1s ease;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: 'Helvetica', 'Trebuchet',Arial ;
+    animation: none; 
+}
+
+form button.fx-push:hover {
+    box-shadow: 0 2px 0 #916122, 0 4px 8px rgba(0,0,0,0.3);
+    transform: translateY(4px);
+    
+    animation: none;
+    background: linear-gradient(145deg, #FFDD57 0%, #FFCB05 100%);
+    color: white;
+}
+
+
+form button.fx-push:active {
+    box-shadow: 0 0 0 #c41f3a, 0 2px 4px rgba(0,0,0,0.3);
+    
+    transform: translateY(6px);
+}
+
+
+/*
+Bolhas ascendentes
+*/
+
+.particle-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    
+    z-index: -1; 
+    
+    overflow: hidden; 
+}
+
+.particle {
+    position: absolute;
+    
+    bottom: -20px; 
+    
+    background-color: rgba(255, 255, 255, 0.15); /* Branco com 15% de opacidade */
+    border-radius: 50%;
+    
+    animation: subir 10s infinite linear;
+    
+    opacity: 0;
+}
+
+@keyframes subir {
+    0% {
+        transform: translateY(0);
+        opacity: 0;
+    }
+    10% {
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-100vh) translateY(-20px);
+        opacity: 0;
+    }
+}
+
+
+
+.particle:nth-child(1) {
+    width: 10px;
+    height: 10px;
+    left: 10%; 
+    animation-duration: 8s; 
+    animation-delay: 0s; 
+}
+
+.particle:nth-child(2) {
+    width: 5px;
+    height: 5px;
+    left: 20%;
+    animation-duration: 5s;
+    animation-delay: 1s; 
+}
+
+.particle:nth-child(3) {
+    width: 8px;
+    height: 8px;
+    left: 30%;
+    animation-duration: 7s;
+    animation-delay: 2s;
+}
+
+.particle:nth-child(4) {
+    width: 12px;
+    height: 12px;
+    left: 40%;
+    animation-duration: 6s;
+    animation-delay: 0.5s;
+}
+
+.particle:nth-child(5) {
+    width: 4px;
+    height: 4px;
+    left: 50%;
+    animation-duration: 9s;
+    animation-delay: 3s;
+}
+
+.particle:nth-child(6) {
+    width: 10px;
+    height: 10px;
+    left: 60%;
+    animation-duration: 10s;
+    animation-delay: 1.5s;
+}
+
+.particle:nth-child(7) {
+    width: 6px;
+    height: 6px;
+    left: 70%;
+    animation-duration: 5s;
+    animation-delay: 0s;
+}
+
+.particle:nth-child(8) {
+    width: 8px;
+    height: 8px;
+    left: 80%;
+    animation-duration: 8s;
+    animation-delay: 4s;
+}
+
+.particle:nth-child(9) {
+    width: 3px;
+    height: 3px;
+    left: 85%;
+    animation-duration: 6s;
+    animation-delay: 2s;
+}
+
+.particle:nth-child(10) {
+    width: 10px;
+    height: 10px;
+    left: 90%;
+    animation-duration: 12s;
+    animation-delay: 0.2s;
+}

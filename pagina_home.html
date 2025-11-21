@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Lucas Sakate">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mundo Pokémon - Home</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="pag_home.css">
+    <link rel="icon" type="png" href="pokebola.png">
+
+</head>
+<body>
+
+    <div class="parallax bg-hero">
+        <div class="hero-text hidden">
+            <h1>Mundo Pokémon</h1>
+            <p>Role para baixo e comece sua jornada</p>
+        </div>
+    </div>
+
+    <section class="section-content">
+        <div class="container hidden">
+            <h2 style="color: #3B4CCA;">Explore o Desconhecido</h2>
+            <p>
+                Bem-vindo treinador! O mundo Pokémon é vasto e cheio de mistérios.
+                Aqui você encontrará criaturas de todos os tipos, desde as profundezas
+                dos oceanos até o topo das montanhas mais altas.
+            </p>
+        </div>
+    </section>
+
+    <div class="parallax bg-floresta">
+        <div class="hero-text hidden">
+            <h2>Habitat Selvagem</h2>
+            <p>Cuidado com a grama alta!</p>
+        </div>
+    </div>
+
+    <section class="section-content" style="background-color: #f9f9f9;">
+        <div class="container">
+            <div class="pokemon-card hidden">
+                
+                <div class="card-image">
+                    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/6.png" alt="Charizard">
+                </div>
+
+                <div class="card-info">
+                    <span class="type-badge">FOGO / VOADOR</span>
+                    <h2>Charizard #006</h2>
+                    <p>
+                        Charizard voa pelo céu em busca de oponentes poderosos. 
+                        Ele cospe fogo de temperatura tão alta que derrete qualquer coisa. 
+                        No entanto, ele nunca vira seu hálito ardente contra qualquer oponente 
+                        mais fraco que ele.
+                    </p>
+                    <p><strong>Habilidade:</strong> Blaze</p>
+                    <p><strong>Altura:</strong> 1.7m</p>
+                    <button style="margin-top: 15px; padding: 10px 20px; background: #3B4CCA; color: white; border: none; border-radius: 5px; cursor: pointer;">Ver Status</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <div class="parallax bg-agua">
+        <div class="hero-text hidden">
+            <h2>Mestres da Água</h2>
+            <p>A jornada continua além do horizonte.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>Empresa Júnior&copy; 2025</p>
+    </footer>
+
+    <script>
+        const elementosEscondidos = document.querySelectorAll('.hidden');
+
+        const observador = new IntersectionObserver((entradas) => {
+            entradas.forEach((entrada) => {
+                if (entrada.isIntersecting) {
+                    entrada.target.classList.add('show');
+                } else {
+                }
+            });
+        });
+
+        elementosEscondidos.forEach((el) => observador.observe(el));
+    </script>
+
+</body>
+</html>

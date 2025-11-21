@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Lucas Sakate"> 
+    <link rel="stylesheet" href="./estilos.css">
+    <link rel= "icon" type = "png" href ="pokebola.png" > <!-- lembrar de ver o comando <form> 
+        para fazer o login com um usuário específico
+        -->
+
+    <title>Página de Login</title>
+</head>
+<body>
+    <div class="particle-container">
+        <span class="particle"></span>
+        <span class="particle"></span>
+        <span class="particle"></span>
+        <span class="particle"></span>
+        <span class="particle"></span>
+        <span class="particle"></span>
+        <span class="particle"></span>
+        <span class="particle"></span>
+        <span class="particle"></span>
+        <span class="particle"></span>
+    </div>
+
+    <header>
+
+        <div>
+            <img src="https://i.pinimg.com/originals/44/34/29/44342912ba00f76dc17e0a57931ca978.png" alt="Pikachu" class="pikachu_img" style = "width:100px; height:100px" >
+        </div>
+
+    </header>
+    
+    <main>
+        <form onsubmit="verificarLogin(event)">
+            <div>
+                <h1>Login</h1>
+                <p>Insira suas credenciais</p>
+             </div>               
+            
+            <div>
+                <label for="lg">E-mail:</label>
+                <input type="text" id="lg" placeholder="Digite seu e-mail">
+            </div>
+
+            <div>
+                <label for="psw">Senha:</label>
+                <input type="password" id="psw" placeholder="Digite sua senha">
+            </div>
+
+            <div class="frgtpassword">
+                <a href="esqueceu_senha.html">Esqueceu sua senha?</a>
+                <br> 
+            </div>
+            
+            <button type="submit" class="fx-push" id="btt">Entrar</button>        
+
+        </form>      
+
+        <script src="index.js"> </script>
+
+
+    </main>
+    
+    <footer>
+        <p>  Empresa Júnior PUC-Rio  </p>
+    </footer>
+</body>
+</html>
+
+<!-- 
+<b> É o bold, o negrito;
+
+<i> é o itálico;
+
+<strong> Palavra com maior importância, destaca;
+
+<em> Destaque, porém em um nível menor;
+
+<br> Pula linha;
+
+<abbr> = Abreviação da palavra, ao passar o cursor do mouse, 
+aparece uma descrição;
+
+<form> = Local em que haverá uma interação do usuário
+
+<Input type="radio" value = "Python" id="p1" -> cria bolinhas para que você 
+selecione;
+
+name= "pergunta1"> <label> no for="" você bota o id do item-> Interativo.
+
+<input type="text" -> Local para preencher com string e placeholder = insere a 
+escrita dentro do quadrado para preencher com determinado conteúdo;
+
+input type="password" -> região para senha
+
+input type="date" -> você insere uma data
+
+input type="checkbox" -> Quadradinho que vc seleciona mais de um
+
+input type="file" ->Insere 1 arquivo
+
+select name="menu suspenso" id="" ->Menu suspenso
+e para inserir os itens que irão dentro desse menu: <option value="id">opcão1 </option>
+
+img -> imagem, src -> source, endereço da imagem (url ou imagem dentro da pasta);
+alt -> texto alternativo caso a imagem n apareça;
+figure -> bote a tag img dentro de figure e use a tag figcaption para adicionar uma 
+descrição embaixo da imagem;
+ 
+<span style= "" > -> Cobre somente o campo que o texto ocupa (linha);
+<div> -> Cobre o parágrafo inteiro da página (bloco);
+
+
+
+
+
+
+
+
+
+-->
